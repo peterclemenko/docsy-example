@@ -1,5 +1,9 @@
 /public
+/tmp
 resources/
 node_modules/
-package-lock.json
 .hugo_build.lock
+packages/hugoautogen/hugo_packagemeta.json
+
+# Lychee link-check cache: derived from link-cache.jsonc by lychee-norm-cache
+.lycheecache

@@ -3,8 +3,11 @@ caseSensitive: true
 words:
   - chalin
   - docset
-  - Docsy
+  - docsy
   - errorf
+  - github
   - gohugoio
   - Goldydocs
+  - gomod
+  - hugoautogen
   - pageinfo

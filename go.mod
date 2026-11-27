@@ -1,7 +1,5 @@
-module github.com/google/docsy-example
+module github.com/docsy/docsy-example
 
 go 1.12
 
-require github.com/google/docsy v0.14.3
-
-// cSpell:ignore github docsy
+require github.com/docsy/docsy/theme v0.18.1 // indirect
